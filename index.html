@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nobar Sinau Bareng | Pesta Babi - 11 Mei 2026</title>
+    
+    <!-- Meta untuk WA/IG Preview -->
+    <meta property="og:title" content="Nobar Sinau Bareng: Pesta Babi">
+    <meta property="og:description" content="Senin, 11 Mei 2026 | 20.00 WIB | Rumahku, Pare. HTM Gratis. Diskusi terbuka!">
+    <meta property="og:type" content="website">
+    <meta name="theme-color" content="#e63946">
+    
+    <!-- Font Sinematik -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(145deg, #0a0a0a 0%, #1a1a2e 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Inter', sans-serif;
+            padding: 20px;
+        }
+
+        .poster {
+            width: 100%;
+            max-width: 600px;
+            background: #0a0a0a;
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 30px 50px -15px rgba(0,0,0,0.9), 0 0 0 1px rgba(255,255,255,0.1);
+        }
+
+        /* ============ GAMBAR POSTER UTAMA ============ */
+        .poster-artwork {
+            width: 100%;
+            aspect-ratio: 3/4;
+            background: linear-gradient(180deg, #1a0a0a 0%, #2d0a0a 30%, #4a1010 60%, #1a0a0a 100%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 30px 25px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .poster-artwork::before {
+            content: "";
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(ellipse at center, rgba(255,60,30,0.18) 0%, transparent 70%);
+            animation: glowPulse 4s ease-in-out infinite;
+        }
+
+        @keyframes glowPulse {
+            0%, 100% { opacity: 0.3; transform: scale(1); }
+            50% { opacity: 0.7; transform: scale(1.08); }
+        }
+
+        .pig-particle {
+            position: absolute;
+            font-size: 14px;
+            opacity: 0.12;
+            animation: floatParticle 8s ease-in-out infinite;
+        }
+        .pig-particle:nth-child(1) { top: 10%; left: 5%; animation-delay: 0s; }
+        .pig-particle:nth-child(2) { top: 25%; right: 8%; animation-delay: 2s; }
+        .pig-particle:nth-child(3) { bottom: 20%; left: 10%; animation-delay: 4s; }
+        .pig-particle:nth-child(4) { bottom: 35%; right: 12%; animation-delay: 6s; }
+        .pig-particle:nth-child(5) { top: 50%; left: 3%; animation-delay: 3s; }
+
+        @keyframes floatParticle {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            25% { transform: translateY(-15px) rotate(5deg); }
+            50% { transform: translateY(-5px) rotate(-3deg); }
+            75% { transform: translateY(-20px) rotate(2deg); }
+        }
+
+        .org-badges {
+            position: relative;
+            z-index: 2;
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-bottom: 18px;
+        }
+
+        .org-badges span {
+            background: rgba(255,255,255,0.08);
+            border: 1px solid rgba(255,255,255,0.1);
+            color: #ccc;
+            font-size: 9px;
+            letter-spacing: 2px;
+            padding: 5px 12px;
+            border-radius: 20px;
+            text-transform: uppercase;
+        }
+
+        .film-title {
+            position: relative;
+            z-index: 2;
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 52px;
+            font-weight: 400;
+            color: #e63946;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            line-height: 0.9;
+            margin-bottom: 8px;
+            text-shadow: 0 0 30px rgba(230,57,70,0.5);
+        }
+
+        .film-subtitle {
+            position: relative;
+            z-index: 2;
+            font-size: 13px;
+            color: #f1c40f;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 28px;
+            font-weight: 700;
+        }
+
+        .film-divider {
+            position: relative;
+            z-index: 2;
+            width: 70px;
+            height: 2px;
+            background: #e63946;
+            margin-bottom: 22px;
+        }
+
+        .doc-label {
+            position: relative;
+            z-index: 2;
+            font-size: 10px;
+            color: #aaa;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+        }
+
+        .director-line {
+            position: relative;
+            z-index: 2;
+            font-size: 12px;
+            color: #fff;
+            font-weight: bold;
+            margin-bottom: 6px;
+        }
+
+        .producer-line {
+            position: relative;
+            z-index: 2;
+            font-size: 9px;
+            color: #999;
+            line-height: 1.6;
+            max-width: 90%;
+        }
+
+        .content {
+            padding: 25px 25px 35px 25px;
+            background: #0f0f12;
+        }
+
+        .nobar-title {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .nobar-title h2 {
+            color: #f39c12;
+            font-size: 26px;
+            letter-spacing: 2px;
+            font-weight: 800;
+            text-transform: uppercase;
+            background: rgba(243,156,18,0.12);
+            display: inline-block;
+            padding: 6px 20px;
+            border-radius: 40px;
+        }
+
+        .detail-box {
+            background: #1c1c24;
+            border-radius: 20px;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-left: 4px solid #e74c3c;
+        }
+
+        .detail-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 16px;
+            color: #ecf0f1;
+            font-size: 15px;
+            flex-wrap: wrap;
+        }
+
+        .detail-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .icon {
+            font-size: 22px;
+            min-width: 32px;
+            text-align: center;
+        }
+
+        .label {
+            font-weight: bold;
+            color: #e74c3c;
+            min-width: 85px;
+        }
+
+        .value {
+            color: #bdc3c7;
+            word-break: break-word;
+        }
+
+        .cp-highlight {
+            background: #2c3e50;
+            padding: 12px;
+            border-radius: 12px;
+            text-align: center;
+            font-size: 18px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            margin-top: 10px;
+        }
+
+        .cp-highlight span {
+            color: #f1c40f;
+            font-size: 20px;
+        }
+
+        .qr-section {
+            text-align: center;
+            margin: 20px 0 10px 0;
+        }
+
+        .qr-section img {
+            border-radius: 12px;
+            border: 3px solid #2c3e50;
+            background: white;
+            padding: 8px;
+        }
+
+        .qr-text {
+            font-size: 11px;
+            color: #7f8c8d;
+            margin-top: 8px;
+        }
+
+        .footer-note {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 12px;
+            color: #7f8c8d;
+            border-top: 1px solid #2c2c34;
+            padding-top: 18px;
+            line-height: 1.6;
+        }
+
+        .btn-wa {
+            background: #25D366;
+            padding: 14px;
+            border-radius: 50px;
+            text-align: center;
+            color: white;
+            font-weight: bold;
+            text-decoration: none;
+            display: block;
+            margin-top: 15px;
+            transition: all 0.2s;
+            font-size: 16px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        .btn-wa:hover {
+            background: #128C7E;
+            transform: scale(1.02);
+        }
+
+        @media (max-width: 500px) {
+            .content { padding: 20px; }
+            .detail-item { flex-direction: column; align-items: flex-start; gap: 4px; }
+            .label { min-width: auto; }
+            .nobar-title h2 { font-size: 20px; }
+            .cp-highlight span { font-size: 16px; }
+            .film-title { font-size: 38px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="poster">
+        <div class="poster-artwork">
+            <span class="pig-particle">🐷</span>
+            <span class="pig-particle">🐗</span>
+            <span class="pig-particle">🐷</span>
+            <span class="pig-particle">🐗</span>
+            <span class="pig-particle">🐷</span>
+
+            <div class="org-badges">
+                <span>GREENPEACE</span>
+                <span>PUSAKA</span>
+                <span>WATCHDOC</span>
+                <span>JUBI</span>
+            </div>
+
+            <div class="film-title">PESTA BABI</div>
+            <div class="film-subtitle">Kolonialisme di Zaman Kita</div>
+            <div class="film-divider"></div>
+            <div class="doc-label">A DOCUMENTARY</div>
+            <div class="director-line">SUTRADARA CYPRI DALE &amp; DANDHY LAKSONO</div>
+            <div class="producer-line">
+                PRODUSER EKSEKUTIF BRANDY SAMPERANTE, ARI TRISMANA, ARIE ROMPAS, SUSI HABIYANTI, VICTOR MAMBOR<br>
+                PRODUSER FANDIH BAGUS, HARRY MAULANA, M SRIDIPO, RIZKY PP
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="nobar-title">
+                <h2>🔥 Nobar Sinau Bareng 🔥</h2>
+            </div>
+
+            <div class="detail-box">
+                <div class="detail-item">
+                    <div class="icon">📅</div>
+                    <div class="label">Tanggal</div>
+                    <div class="value">Senin, 11 Mei 2026</div>
+                </div>
+
+                <div class="detail-item">
+                    <div class="icon">⏰</div>
+                    <div class="label">Jam</div>
+                    <div class="value">19.00 WIB - Selesai</div>
+                </div>
+
+                <div class="detail-item">
+                    <div class="icon">📍</div>
+                    <div class="label">Tempat</div>
+                    <div class="value">Rumahku, Kediri (Alamat lengkap via WA)</div>
+                </div>
+
+                <div class="detail-item">
+                    <div class="icon">💸</div>
+                    <div class="label">HTM</div>
+                    <div class="value">Gratis untuk umum</div>
+                </div>
+
+                <div class="detail-item">
+                    <div class="icon">🎤</div>
+                    <div class="label">Format</div>
+                    <div class="value">Nonton bareng + Diskusi terbuka & reflektif</div>
+                </div>
+            </div>
+
+            <div class="cp-highlight">
+                📲 CP: <span>0851-6865-8314</span>
+            </div>
+
+            <div class="qr-section">
+                <img src="https://api.qrserver.com/v1/create-qr-code/?size=140x140&data=https://wa.me/6285168658314?text=Halo%20mau%20daftar%20nobar%20Sinau%20Bareng%2011%20Mei" alt="QR WhatsApp">
+                <div class="qr-text">Scan untuk daftar via WhatsApp</div>
+            </div>
+
+            <a href="https://wa.me/6285168658314?text=Halo%20saya%20mau%20daftar%20nobar%20Sinau%20Bareng%20tanggal%2011%20Mei%202026" class="btn-wa" target="_blank">
+                💬 Klik Daftar / Gabung Grup WA
+            </a>
+
+            <div class="footer-note">
+                🎬 <strong>Sinau Bareng: Pesta Babi</strong><br>
+                Film dokumenter oleh Watchdoc, Greenpeace, Pusaka, Jubi<br>
+                ✨ Semua ngomong, semua punya jatah — bukan cuma nobar biasa!<br><br>
+                #Papuabukantanahkosong #PestaBabi #NobarKediri #SinauBareng
+            </div>
+        </div>
+    </div>
+</body>
+</html>
